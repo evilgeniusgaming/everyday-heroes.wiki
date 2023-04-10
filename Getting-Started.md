@@ -1,3 +1,5 @@
+This guide covers the basic process for getting started within the Everyday Heroes system on Foundry. If you have questions about operating Foundry itself, please consult their [knowledge base](https://foundryvtt.com/kb/).
+
 ## 1. Create a new actor
 
 In the actor's sidebar tab use the "Create Actor" to create your new hero. You'll need to have the Gamemaster role or Foundry permissions to create actors for this to work.
