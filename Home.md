@@ -1,3 +1,4 @@
-Welcome to the everyday-heroes wiki!
+Welcome to the Everyday Heroes™ guide for Foundry.
 
+[[Installation]]
 [[Getting Started]]
