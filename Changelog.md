@@ -1,0 +1,95 @@
+# Everyday Heroes System
+## [0.1.4]
+- [[#38]] Fix bug with belt-fed weapons being unable to use suppressive fire
+- [[#39]] Improve compendium support in v11
+- [[#41]] Add missing effect to add wisdom initiative ability to Sixth Sense
+- [[#42]] Fix advancement name for trades
+- [[#44]] Fix issue with display SVG images without explicit widths or heights for items
+- [[#45]] Fix issue with persona entries not being saves
+
+## [0.1.3]
+- [[#34]] Add archetypes sections to free rules
+- [[#35]] Don't show first weapon mode hint in NPC weapon descriptions
+- [[#36]] Improve spacing & list styling in NPC weapon descriptions
+- Fix layout with health config control on Chrome
+- Remove links to Core Rulebook content from free classes
+
+## [0.1.2]
+- [[#8]] Fix editor select dropdown being locked on locked sheets
+- [[#12]] Add ability override for damage on items & "No Ability" option for attacks
+- [[#19], [#30]] Add special movement types
+- [[#20]] Fix incorrect display of weapons with no damage on NPC sheets
+- [[#21]] Allow dice to be stepped beneath lowest denomination
+- [[#22]] Display half damage for swarm attacks
+- [[#23]] Add ability to override ability used with explosive attacks
+- [[#26]] Add ability to roll more than one influence die on tricks & add bonuses
+- [[#27]] Plans & tricks automatically set up resource consumption
+- [[#32]] Disable editing mode control on locked actor sheets
+- Improve artwork for plans & tricks
+- Add save DCs for plans & tricks
+
+## [0.1.1]
+- [[#7]] Fix issue with sheets not rendering if invalid units are provided
+- [[#9]] Remove long range on weapons when in burst mode
+- [[#10]] Add support minimum values on hit dice rolls
+- [[#13]] Add support for special senses on NPCs 
+- [[#13]] Add ability to remove equipment from equipment list
+- [[#13]] Fix issue with damage mod not showing all applicable bonuses
+- [[#13]] Improve layout of biography editor
+- [[#14]] Add support for recharge features on NPCs
+- [[#15]] Improve how thrown weapons display on NPC sheets
+- [[#15]] Add proper explosive display on NPC sheets
+- [[#15]] Fix bug preventing ammunition from being selected on NPC weapons
+- [[#17]] Add speed reduction when wearing awkward armor
+- [[#18]] Add support for formulas in DCs for inline enrichers
+
+## 0.1.0
+- Initial release of Everyday Heroes system
+
+# Core Rulebook
+## 1.2
+- Add v11 banner images for packs
+- Fix ability score increase on Misfit
+- [[#41]] Add effect to Sixth Sense to allow Wisdom to be used for initiative
+- [[#42]] Add missing advancement for profession special features
+
+## 1.1
+- Copy free content from system into Core Rulebook compendiums
+- Hide system compendiums by default, add system setting to unhide them
+
+## 1.0
+- Initial release of core rulebook
+
+[0.1.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.0...release-0.1.1
+[0.1.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.1...release-0.1.2
+[0.1.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.2...release-0.1.3
+[0.1.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.3...release-0.1.4
+
+[#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
+[#8]: https://github.com/evilgeniusgaming/everyday-heroes/issues/8
+[#9]: https://github.com/evilgeniusgaming/everyday-heroes/issues/9
+[#10]: https://github.com/evilgeniusgaming/everyday-heroes/issues/10
+[#12]: https://github.com/evilgeniusgaming/everyday-heroes/issues/12
+[#13]: https://github.com/evilgeniusgaming/everyday-heroes/issues/13
+[#14]: https://github.com/evilgeniusgaming/everyday-heroes/issues/14
+[#15]: https://github.com/evilgeniusgaming/everyday-heroes/issues/15
+[#17]: https://github.com/evilgeniusgaming/everyday-heroes/issues/17
+[#18]: https://github.com/evilgeniusgaming/everyday-heroes/issues/18
+[#19]: https://github.com/evilgeniusgaming/everyday-heroes/issues/19
+[#20]: https://github.com/evilgeniusgaming/everyday-heroes/issues/20
+[#21]: https://github.com/evilgeniusgaming/everyday-heroes/issues/21
+[#22]: https://github.com/evilgeniusgaming/everyday-heroes/issues/22
+[#23]: https://github.com/evilgeniusgaming/everyday-heroes/issues/23
+[#26]: https://github.com/evilgeniusgaming/everyday-heroes/issues/26
+[#27]: https://github.com/evilgeniusgaming/everyday-heroes/issues/27
+[#30]: https://github.com/evilgeniusgaming/everyday-heroes/issues/30
+[#32]: https://github.com/evilgeniusgaming/everyday-heroes/issues/32
+[#34]: https://github.com/evilgeniusgaming/everyday-heroes/issues/34
+[#35]: https://github.com/evilgeniusgaming/everyday-heroes/issues/35
+[#36]: https://github.com/evilgeniusgaming/everyday-heroes/issues/36
+[#38]: https://github.com/evilgeniusgaming/everyday-heroes/issues/38
+[#39]: https://github.com/evilgeniusgaming/everyday-heroes/issues/39
+[#41]: https://github.com/evilgeniusgaming/everyday-heroes/issues/41
+[#42]: https://github.com/evilgeniusgaming/everyday-heroes/issues/42
+[#44]: https://github.com/evilgeniusgaming/everyday-heroes/issues/44
+[#45]: https://github.com/evilgeniusgaming/everyday-heroes/issues/45
