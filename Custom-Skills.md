@@ -29,3 +29,5 @@ Next, open up your `world.json` or `module.json` file within your world folder a
 ```
 
 Restart Foundry to reload the world or module manifest and everything should be good to go.
+
+Other configuration options can be changed the same way. Check [[Configuration Customization]] for a more extensive list.
