@@ -1,4 +1,9 @@
 # Everyday Heroes System
+## 0.1.5 (in progress)
+- [[#28]] Add Hit Dice as valid consumption target
+- [[#31]] Allow classes & archetypes to be associated with classes, plans, and tricks
+- [[#53]] Add central canonical item list based on item identifiers
+
 ## [0.1.4]
 - [[#38]] Fix bug with belt-fed weapons being unable to use suppressive fire
 - [[#39]] Improve compendium support in v11
@@ -47,6 +52,10 @@
 - Initial release of Everyday Heroes system
 
 # Core Rulebook
+## 1.3 (in progress)
+- [[#28]] Add hit dice recovery to "Great Cook"
+- [[#47]] Fix issue with Jack of All Trades not being applied properly
+
 ## 1.2
 - Add v11 banner images for packs
 - Fix ability score increase on Misfit
@@ -82,7 +91,9 @@
 [#23]: https://github.com/evilgeniusgaming/everyday-heroes/issues/23
 [#26]: https://github.com/evilgeniusgaming/everyday-heroes/issues/26
 [#27]: https://github.com/evilgeniusgaming/everyday-heroes/issues/27
+[#28]: https://github.com/evilgeniusgaming/everyday-heroes/issues/28
 [#30]: https://github.com/evilgeniusgaming/everyday-heroes/issues/30
+[#31]: https://github.com/evilgeniusgaming/everyday-heroes/issues/31
 [#32]: https://github.com/evilgeniusgaming/everyday-heroes/issues/32
 [#34]: https://github.com/evilgeniusgaming/everyday-heroes/issues/34
 [#35]: https://github.com/evilgeniusgaming/everyday-heroes/issues/35
@@ -93,3 +104,5 @@
 [#42]: https://github.com/evilgeniusgaming/everyday-heroes/issues/42
 [#44]: https://github.com/evilgeniusgaming/everyday-heroes/issues/44
 [#45]: https://github.com/evilgeniusgaming/everyday-heroes/issues/45
+[#47]: https://github.com/evilgeniusgaming/everyday-heroes/issues/47
+[#53]: https://github.com/evilgeniusgaming/everyday-heroes/issues/53
