@@ -76,7 +76,7 @@
 [0.1.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.1...release-0.1.2
 [0.1.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.2...release-0.1.3
 [0.1.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.3...release-0.1.4
-[0.1.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.4...release-0.1.5
+[0.1.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.4...release-0.1.5
 
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
 [#8]: https://github.com/evilgeniusgaming/everyday-heroes/issues/8
