@@ -1,5 +1,5 @@
 # Everyday Heroes System
-## 0.1.5 (in progress)
+## [0.1.5]
 - [#25]: Auto-adjust NPC token sizes based on actor size changes
 - [#28]: Add Hit Dice as valid consumption target
 - [#31]: Allow classes & archetypes to be associated with classes, plans, and tricks
@@ -76,6 +76,7 @@
 [0.1.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.1...release-0.1.2
 [0.1.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.2...release-0.1.3
 [0.1.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.3...release-0.1.4
+[0.1.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.4...release-0.1.5
 
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
 [#8]: https://github.com/evilgeniusgaming/everyday-heroes/issues/8
