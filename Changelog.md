@@ -1,8 +1,11 @@
 # Everyday Heroes System
 ## 0.1.5 (in progress)
-- [[#28]] Add Hit Dice as valid consumption target
-- [[#31]] Allow classes & archetypes to be associated with classes, plans, and tricks
-- [[#53]] Add central canonical item list based on item identifiers
+- [#25]: Auto-adjust NPC token sizes based on actor size changes
+- [#28]: Add Hit Dice as valid consumption target
+- [#31]: Allow classes & archetypes to be associated with classes, plans, and tricks
+- [#48]: Add button to damage/repair armor
+- [#53]: Add central canonical item list based on item identifiers
+- [#55]: Move type-specific _pre socket handler logic into system data models
 
 ## [0.1.4]
 - [[#38]] Fix bug with belt-fed weapons being unable to use suppressive fire
@@ -89,6 +92,7 @@
 [#21]: https://github.com/evilgeniusgaming/everyday-heroes/issues/21
 [#22]: https://github.com/evilgeniusgaming/everyday-heroes/issues/22
 [#23]: https://github.com/evilgeniusgaming/everyday-heroes/issues/23
+[#25]: https://github.com/evilgeniusgaming/everyday-heroes/issues/25
 [#26]: https://github.com/evilgeniusgaming/everyday-heroes/issues/26
 [#27]: https://github.com/evilgeniusgaming/everyday-heroes/issues/27
 [#28]: https://github.com/evilgeniusgaming/everyday-heroes/issues/28
@@ -105,4 +109,6 @@
 [#44]: https://github.com/evilgeniusgaming/everyday-heroes/issues/44
 [#45]: https://github.com/evilgeniusgaming/everyday-heroes/issues/45
 [#47]: https://github.com/evilgeniusgaming/everyday-heroes/issues/47
+[#48]: https://github.com/evilgeniusgaming/everyday-heroes/issues/48
 [#53]: https://github.com/evilgeniusgaming/everyday-heroes/issues/53
+[#55]: https://github.com/evilgeniusgaming/everyday-heroes/issues/55
