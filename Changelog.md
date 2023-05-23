@@ -1,4 +1,13 @@
 # Everyday Heroes System
+## 0.2.0 (in progress)
+- [#56]: Add custom `@FallbackUUID` enricher that will display plain text if link isn't found
+- [#61]: Make it so ability can be chosen when rolling a skill check
+- [#63]: Fix incorrect temp HP values in "When a plan comes together"
+- [#67]: Add "per turn" feature use period
+- [#68]: Fix error with creating weapons directly on NPC sheets
+- [#70]: Fix explosives on NPC sheets missing properties list
+- [#71]: Journals can now specify a custom CSS class using flags
+
 ## [0.1.5]
 - [#25]: Auto-adjust NPC token sizes based on actor size changes
 - [#28]: Add Hit Dice as valid consumption target
@@ -56,8 +65,11 @@
 
 # Core Rulebook
 ## 1.3 (in progress)
-- [[#28]] Add hit dice recovery to "Great Cook"
-- [[#47]] Fix issue with Jack of All Trades not being applied properly
+- [#28]: Add hit dice recovery to "Great Cook"
+- [#47]: Fix issue with "Jack of All Trades" not being applied properly
+- [#62]: Fix "Expect the Unexpected" adding to defense bonus, not overriding it
+- [#63]: Fix incorrect temp HP values in "When a plan comes together"
+- [#67]: Add per-turn uses to NPC features
 
 ## 1.2
 - Add v11 banner images for packs
@@ -113,3 +125,11 @@
 [#48]: https://github.com/evilgeniusgaming/everyday-heroes/issues/48
 [#53]: https://github.com/evilgeniusgaming/everyday-heroes/issues/53
 [#55]: https://github.com/evilgeniusgaming/everyday-heroes/issues/55
+[#56]: https://github.com/evilgeniusgaming/everyday-heroes/issues/56
+[#61]: https://github.com/evilgeniusgaming/everyday-heroes/issues/61
+[#62]: https://github.com/evilgeniusgaming/everyday-heroes/issues/62
+[#63]: https://github.com/evilgeniusgaming/everyday-heroes/issues/63
+[#67]: https://github.com/evilgeniusgaming/everyday-heroes/issues/67
+[#68]: https://github.com/evilgeniusgaming/everyday-heroes/issues/68
+[#70]: https://github.com/evilgeniusgaming/everyday-heroes/issues/70
+[#71]: https://github.com/evilgeniusgaming/everyday-heroes/issues/71
