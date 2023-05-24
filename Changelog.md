@@ -7,6 +7,7 @@
 - [#68]: Fix error with creating weapons directly on NPC sheets
 - [#70]: Fix explosives on NPC sheets missing properties list
 - [#71]: Journals can now specify a custom CSS class using flags
+- [#72]: Add Power type that mirrors Plan & Trick for Wise heroes
 
 ## [0.1.5]
 - [#25]: Auto-adjust NPC token sizes based on actor size changes
@@ -133,3 +134,4 @@
 [#68]: https://github.com/evilgeniusgaming/everyday-heroes/issues/68
 [#70]: https://github.com/evilgeniusgaming/everyday-heroes/issues/70
 [#71]: https://github.com/evilgeniusgaming/everyday-heroes/issues/71
+[#72]: https://github.com/evilgeniusgaming/everyday-heroes/issues/72
