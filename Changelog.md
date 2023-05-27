@@ -1,5 +1,6 @@
 # Everyday Heroes System
 ## 0.2.0 (in progress)
+- [#50]: Support additional damage groups & display them properly on NPC sheets
 - [#56]: Add custom `@FallbackUUID` enricher that will display plain text if link isn't found
 - [#61]: Make it so ability can be chosen when rolling a skill check
 - [#63]: Fix incorrect temp HP values in "When a plan comes together"
@@ -68,6 +69,7 @@
 ## 1.3 (in progress)
 - [#28]: Add hit dice recovery to "Great Cook"
 - [#47]: Fix issue with "Jack of All Trades" not being applied properly
+- [#50]: Switch from using bonus damage fields to supplemental damage groups for certain NPCs
 - [#62]: Fix "Expect the Unexpected" adding to defense bonus, not overriding it
 - [#63]: Fix incorrect temp HP values in "When a plan comes together"
 - [#67]: Add per-turn uses to NPC features
@@ -124,6 +126,7 @@
 [#45]: https://github.com/evilgeniusgaming/everyday-heroes/issues/45
 [#47]: https://github.com/evilgeniusgaming/everyday-heroes/issues/47
 [#48]: https://github.com/evilgeniusgaming/everyday-heroes/issues/48
+[#50]: https://github.com/evilgeniusgaming/everyday-heroes/issues/50
 [#53]: https://github.com/evilgeniusgaming/everyday-heroes/issues/53
 [#55]: https://github.com/evilgeniusgaming/everyday-heroes/issues/55
 [#56]: https://github.com/evilgeniusgaming/everyday-heroes/issues/56
