@@ -5,6 +5,8 @@
 - [#43]: Add support for multiple damage types
 - [#50]: Support additional damage groups & display them properly on NPC sheets
 - [#56]: Add custom `@FallbackUUID` enricher that will display plain text if link isn't found
+- [#58]: Ensure registered items maintain alphabetical order
+- [#59]: Improve formatting of damage cards in chat to make damage types & penetration value clear
 - [#61]: Make it so ability can be chosen when rolling a skill check
 - [#63]: Fix incorrect temp HP values in "When a plan comes together"
 - [#64]: Add ability to associate tags with movements speeds such as "Hover"
@@ -12,12 +14,15 @@
 - [#66]: Fix awkward speed reduction displaying "without armor" when the origin is a shield
 - [#67]: Add "per turn" feature use period
 - [#68]: Fix error with creating weapons directly on NPC sheets
+- [#69]: Add ability for damage to ignore armor
 - [#70]: Fix explosives on NPC sheets missing properties list
 - [#71]: Journals can now specify a custom CSS class using flags
 - [#72]: Add Power type that mirrors Plan & Trick for Wise heroes
 - [#75]: Fix swarm damage not being reduced to `1` when base damage only has a single die
 - [#79]: Fix items with "Attack Action" activation not appearing on NPC sheets
 - [#80]: Swap talent & special feature icons
+- [#81]: Reorder fields on physical items details tab into more logical groupings
+- [#82]: Fix damage application to properly take damage reduction and immunity into account
 
 ## [0.1.5]
 - [#25]: Auto-adjust NPC token sizes based on actor size changes
@@ -86,6 +91,7 @@
 - [#64]: Add "Hover" movement tag to drones
 - [#65]: Organize NPCs into categories
 - [#67]: Add per-turn uses to NPC features
+- [#69]: Update NPCs & "Molotov Cocktail" to ignore armor
 - [#80]: Swap talent & special feature icons
 
 ## 1.2
@@ -147,6 +153,8 @@
 [#53]: https://github.com/evilgeniusgaming/everyday-heroes/issues/53
 [#55]: https://github.com/evilgeniusgaming/everyday-heroes/issues/55
 [#56]: https://github.com/evilgeniusgaming/everyday-heroes/issues/56
+[#58]: https://github.com/evilgeniusgaming/everyday-heroes/issues/58
+[#59]: https://github.com/evilgeniusgaming/everyday-heroes/issues/59
 [#61]: https://github.com/evilgeniusgaming/everyday-heroes/issues/61
 [#62]: https://github.com/evilgeniusgaming/everyday-heroes/issues/62
 [#63]: https://github.com/evilgeniusgaming/everyday-heroes/issues/63
@@ -155,9 +163,12 @@
 [#66]: https://github.com/evilgeniusgaming/everyday-heroes/issues/66
 [#67]: https://github.com/evilgeniusgaming/everyday-heroes/issues/67
 [#68]: https://github.com/evilgeniusgaming/everyday-heroes/issues/68
+[#69]: https://github.com/evilgeniusgaming/everyday-heroes/issues/69
 [#70]: https://github.com/evilgeniusgaming/everyday-heroes/issues/70
 [#71]: https://github.com/evilgeniusgaming/everyday-heroes/issues/71
 [#72]: https://github.com/evilgeniusgaming/everyday-heroes/issues/72
 [#75]: https://github.com/evilgeniusgaming/everyday-heroes/issues/75
 [#79]: https://github.com/evilgeniusgaming/everyday-heroes/issues/79
 [#80]: https://github.com/evilgeniusgaming/everyday-heroes/issues/80
+[#81]: https://github.com/evilgeniusgaming/everyday-heroes/issues/81
+[#82]: https://github.com/evilgeniusgaming/everyday-heroes/issues/82
