@@ -7,6 +7,7 @@
 - [#56]: Add custom `@FallbackUUID` enricher that will display plain text if link isn't found
 - [#58]: Ensure registered items maintain alphabetical order
 - [#59]: Improve formatting of damage cards in chat to make damage types & penetration value clear
+- [#60]: Improve styling of roll configuration dialogs & update them dynamically when configuration changes are made
 - [#61]: Make it so ability can be chosen when rolling a skill check
 - [#63]: Fix incorrect temp HP values in "When a plan comes together"
 - [#64]: Add ability to associate tags with movements speeds such as "Hover"
@@ -156,6 +157,7 @@
 [#56]: https://github.com/evilgeniusgaming/everyday-heroes/issues/56
 [#58]: https://github.com/evilgeniusgaming/everyday-heroes/issues/58
 [#59]: https://github.com/evilgeniusgaming/everyday-heroes/issues/59
+[#60]: https://github.com/evilgeniusgaming/everyday-heroes/issues/60
 [#61]: https://github.com/evilgeniusgaming/everyday-heroes/issues/61
 [#62]: https://github.com/evilgeniusgaming/everyday-heroes/issues/62
 [#63]: https://github.com/evilgeniusgaming/everyday-heroes/issues/63
