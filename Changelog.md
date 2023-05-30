@@ -18,7 +18,6 @@
 - [#69]: Add ability for damage to ignore armor
 - [#70]: Fix explosives on NPC sheets missing properties list
 - [#71]: Journals can now specify a custom CSS class using flags
-- [#72]: Add Power type that mirrors Plan & Trick for Wise heroes
 - [#75]: Fix swarm damage not being reduced to `1` when base damage only has a single die
 - [#79]: Fix items with "Attack Action" activation not appearing on NPC sheets
 - [#80]: Swap talent & special feature icons
