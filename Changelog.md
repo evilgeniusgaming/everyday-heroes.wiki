@@ -23,6 +23,7 @@
 - [#80]: Swap talent & special feature icons
 - [#81]: Reorder fields on physical items details tab into more logical groupings
 - [#82]: Fix damage application to properly take damage reduction and immunity into account
+- [#83]: Move actor sheet section definitions into `CONFIG` to allow modules to define how custom items appear
 
 ## [0.1.5]
 - [#25]: Auto-adjust NPC token sizes based on actor size changes
@@ -172,3 +173,4 @@
 [#80]: https://github.com/evilgeniusgaming/everyday-heroes/issues/80
 [#81]: https://github.com/evilgeniusgaming/everyday-heroes/issues/81
 [#82]: https://github.com/evilgeniusgaming/everyday-heroes/issues/82
+[#83]: https://github.com/evilgeniusgaming/everyday-heroes/issues/83
