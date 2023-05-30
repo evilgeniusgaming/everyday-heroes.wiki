@@ -1,5 +1,5 @@
 # Everyday Heroes System
-## 0.2.0 (in progress)
+## [0.2.0]
 - [#24]: Add targeting information to NPC weapons
 - [#37]: Add hints to "Aquatic" and "Shot" weapon properties on NPCs
 - [#43]: Add support for multiple damage types
@@ -113,6 +113,7 @@
 [0.1.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.2...release-0.1.3
 [0.1.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.3...release-0.1.4
 [0.1.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.4...release-0.1.5
+[0.2.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.5...release-0.2.0
 
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
 [#8]: https://github.com/evilgeniusgaming/everyday-heroes/issues/8
