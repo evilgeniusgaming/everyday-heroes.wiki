@@ -1,4 +1,10 @@
 # Everyday Heroes System
+## 0.2.1 (in progress)
+- [#73]: Add alternate ability lists for skills to provide alternatives by features like "Natural Medicine" or "Debate"
+- [#78]: Add tooltips to equipment properties with hint on their meanings
+- [#84]: Use item icon by default when creating active effects
+- [#85]: Don't automatically add ability modifier to Blinding or Stunning weapons
+
 ## [0.2.0]
 - [#24]: Add targeting information to NPC weapons
 - [#37]: Add hints to "Aquatic" and "Shot" weapon properties on NPCs
@@ -81,7 +87,10 @@
 - Initial release of Everyday Heroes system
 
 # Core Rulebook
-## 1.3 (in progress)
+## 1.4 (in progress)
+- [#85] Remove damage ability override for stunning weapons
+
+## 1.3
 - [#24]: Adjust NPC weapons with proper targeting information (see "Bull", "Mammoth", swarms, vampires, & zombies)
 - [#28]: Add hit dice recovery to "Great Cook"
 - [#37]: Remove unnecessary weapon hints for weapons with "Aquatic" & "Shot" properties
@@ -170,9 +179,13 @@
 [#70]: https://github.com/evilgeniusgaming/everyday-heroes/issues/70
 [#71]: https://github.com/evilgeniusgaming/everyday-heroes/issues/71
 [#72]: https://github.com/evilgeniusgaming/everyday-heroes/issues/72
+[#73]: https://github.com/evilgeniusgaming/everyday-heroes/issues/73
 [#75]: https://github.com/evilgeniusgaming/everyday-heroes/issues/75
+[#78]: https://github.com/evilgeniusgaming/everyday-heroes/issues/78
 [#79]: https://github.com/evilgeniusgaming/everyday-heroes/issues/79
 [#80]: https://github.com/evilgeniusgaming/everyday-heroes/issues/80
 [#81]: https://github.com/evilgeniusgaming/everyday-heroes/issues/81
 [#82]: https://github.com/evilgeniusgaming/everyday-heroes/issues/82
 [#83]: https://github.com/evilgeniusgaming/everyday-heroes/issues/83
+[#84]: https://github.com/evilgeniusgaming/everyday-heroes/issues/84
+[#85]: https://github.com/evilgeniusgaming/everyday-heroes/issues/85
