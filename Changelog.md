@@ -1,6 +1,6 @@
 # Everyday Heroes System
 ## 0.2.1 (in progress)
-- [#73]: Add alternate ability lists for skills to provide alternatives by features like "Natural Medicine" or "Debate"
+- [#73]: Add alternate ability lists for skills to provide alternatives by features like "Cross Training", "Renaissance Thinking", or "Bad Ass"
 - [#78]: Add tooltips to equipment properties with hint on their meanings
 - [#84]: Use item icon by default when creating active effects
 - [#85]: Don't automatically add ability modifier to Blinding or Stunning weapons
