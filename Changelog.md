@@ -88,6 +88,7 @@
 
 # Core Rulebook
 ## 1.4 (in progress)
+- [#49] Add missing Equipment Proficiency to "Raised by Assassins"
 - [#73] Add skill ability alternates
 - [#85] Remove damage ability override for stunning weapons
 
@@ -161,6 +162,7 @@
 [#45]: https://github.com/evilgeniusgaming/everyday-heroes/issues/45
 [#47]: https://github.com/evilgeniusgaming/everyday-heroes/issues/47
 [#48]: https://github.com/evilgeniusgaming/everyday-heroes/issues/48
+[#49]: https://github.com/evilgeniusgaming/everyday-heroes/issues/49
 [#50]: https://github.com/evilgeniusgaming/everyday-heroes/issues/50
 [#53]: https://github.com/evilgeniusgaming/everyday-heroes/issues/53
 [#55]: https://github.com/evilgeniusgaming/everyday-heroes/issues/55
