@@ -88,6 +88,7 @@
 
 # Core Rulebook
 ## 1.4 (in progress)
+- [#73] Add skill ability alternates
 - [#85] Remove damage ability override for stunning weapons
 
 ## 1.3
