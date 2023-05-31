@@ -1,6 +1,7 @@
 # Everyday Heroes System
 ## 0.2.1 (in progress)
 - [#73]: Add alternate ability lists for skills to provide alternatives by features like "Cross Training", "Renaissance Thinking", or "Bad Ass"
+- [#77]: Implement compendium categories for v11
 - [#78]: Add tooltips to equipment properties with hint on their meanings
 - [#84]: Use item icon by default when creating active effects
 - [#85]: Don't automatically add ability modifier to Blinding or Stunning weapons
@@ -184,6 +185,7 @@
 [#72]: https://github.com/evilgeniusgaming/everyday-heroes/issues/72
 [#73]: https://github.com/evilgeniusgaming/everyday-heroes/issues/73
 [#75]: https://github.com/evilgeniusgaming/everyday-heroes/issues/75
+[#77]: https://github.com/evilgeniusgaming/everyday-heroes/issues/77
 [#78]: https://github.com/evilgeniusgaming/everyday-heroes/issues/78
 [#79]: https://github.com/evilgeniusgaming/everyday-heroes/issues/79
 [#80]: https://github.com/evilgeniusgaming/everyday-heroes/issues/80
