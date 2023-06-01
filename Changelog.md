@@ -1,10 +1,12 @@
 # Everyday Heroes System
 ## 0.2.1 (in progress)
+- [#62]: Fix issue with Expect the Unexpected adding to defense bonus, not overriding it
 - [#73]: Add alternate ability lists for skills to provide alternatives by features like "Cross Training", "Renaissance Thinking", or "Bad Ass"
 - [#77]: Implement compendium categories for v11
 - [#78]: Add tooltips to equipment properties with hint on their meanings
 - [#84]: Use item icon by default when creating active effects
 - [#85]: Don't automatically add ability modifier to Blinding or Stunning weapons
+- [#89]: Fix `TraitAdvancement` displaying `Skill Proficiency` rather than `Skill Expertise` when appropriate
 - [#88]: Fix bug preventing healing from HP field on token
 - [#91]: Fix bug causing NPC HP to reduce to 0 when any damage is applied
 
@@ -91,9 +93,10 @@
 
 # Core Rulebook
 ## 1.4 (in progress)
-- [#49] Add missing Equipment Proficiency to "Raised by Assassins"
-- [#73] Add skill ability alternates
-- [#85] Remove damage ability override for stunning weapons
+- [#49]: Add missing Equipment Proficiency to "Raised by Assassins"
+- [#62]: Fix issue with Expect the Unexpected adding to defense bonus, not overriding it
+- [#73]: Add skill ability alternates
+- [#85]: Remove damage ability override for stunning weapons
 
 ## 1.3
 - [#24]: Adjust NPC weapons with proper targeting information (see "Bull", "Mammoth", swarms, vampires, & zombies)
@@ -101,7 +104,6 @@
 - [#37]: Remove unnecessary weapon hints for weapons with "Aquatic" & "Shot" properties
 - [#47]: Fix issue with "Jack of All Trades" not being applied properly
 - [#50]: Switch from using bonus damage fields to supplemental damage groups for certain NPCs
-- [#62]: Fix "Expect the Unexpected" adding to defense bonus, not overriding it
 - [#63]: Fix incorrect temp HP values in "When a plan comes together"
 - [#64]: Add "Hover" movement tag to drones
 - [#65]: Organize NPCs into categories
@@ -197,4 +199,5 @@
 [#84]: https://github.com/evilgeniusgaming/everyday-heroes/issues/84
 [#85]: https://github.com/evilgeniusgaming/everyday-heroes/issues/85
 [#88]: https://github.com/evilgeniusgaming/everyday-heroes/issues/88
+[#89]: https://github.com/evilgeniusgaming/everyday-heroes/issues/89
 [#91]: https://github.com/evilgeniusgaming/everyday-heroes/issues/91
