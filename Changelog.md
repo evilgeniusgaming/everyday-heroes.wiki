@@ -5,6 +5,8 @@
 - [#78]: Add tooltips to equipment properties with hint on their meanings
 - [#84]: Use item icon by default when creating active effects
 - [#85]: Don't automatically add ability modifier to Blinding or Stunning weapons
+- [#88]: Fix bug preventing healing from HP field on token
+- [#91]: Fix bug causing NPC HP to reduce to 0 when any damage is applied
 
 ## [0.2.0]
 - [#24]: Add targeting information to NPC weapons
@@ -194,3 +196,5 @@
 [#83]: https://github.com/evilgeniusgaming/everyday-heroes/issues/83
 [#84]: https://github.com/evilgeniusgaming/everyday-heroes/issues/84
 [#85]: https://github.com/evilgeniusgaming/everyday-heroes/issues/85
+[#88]: https://github.com/evilgeniusgaming/everyday-heroes/issues/88
+[#91]: https://github.com/evilgeniusgaming/everyday-heroes/issues/91
