@@ -1,5 +1,10 @@
 # Everyday Heroes System
-## 0.2.1 (in progress)
+## 0.3.0 (in progress)
+- [#1]: Add vehicle sheets
+
+## 0.2.2 (in progress)
+
+## [0.2.1]
 - [#62]: Fix issue with Expect the Unexpected adding to defense bonus, not overriding it
 - [#73]: Add alternate ability lists for skills to provide alternatives by features like "Cross Training", "Renaissance Thinking", or "Bad Ass"
 - [#77]: Implement compendium categories for v11
@@ -93,6 +98,7 @@
 
 # Core Rulebook
 ## 1.4 (in progress)
+- [#1]: Add vehicles
 - [#49]: Add missing Equipment Proficiency to "Raised by Assassins"
 - [#62]: Fix issue with Expect the Unexpected adding to defense bonus, not overriding it
 - [#73]: Add skill ability alternates
@@ -130,7 +136,9 @@
 [0.1.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.3...release-0.1.4
 [0.1.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.4...release-0.1.5
 [0.2.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.5...release-0.2.0
+[0.2.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.0...release-0.2.1
 
+[#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
 [#8]: https://github.com/evilgeniusgaming/everyday-heroes/issues/8
 [#9]: https://github.com/evilgeniusgaming/everyday-heroes/issues/9
