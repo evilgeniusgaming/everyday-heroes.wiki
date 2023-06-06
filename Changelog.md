@@ -2,7 +2,14 @@
 ## 0.3.0 (in progress)
 - [#1]: Add vehicle sheets
 
-## 0.2.2 (in progress)
+## [0.2.2]
+- [#29]: Display plan & trick limit on Hero sheets, add limit data to archetype talents & multiclass feats
+- [#74]: Support changing HP on actor sheets using deltas (`-4` will subtract 4 hit points from current value)
+- [#87]: Only display relevant classes in list on plan & trick sheets
+- [#98]: Add background to default icons & add a bunch of generic icons for weapons, armor, & explosives
+- [#99]: Prepare system to support module sub-types in v11
+- [#101]: Pass HP changes on actor sheet through `applyDamage` method, support direct changes to `Total DMG`
+- [#102]: Add underlines & tooltips to rollable headers on actor sheets
 
 ## [0.2.1]
 - [#62]: Fix issue with Expect the Unexpected adding to defense bonus, not overriding it
@@ -137,6 +144,7 @@
 [0.1.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.4...release-0.1.5
 [0.2.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.5...release-0.2.0
 [0.2.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.0...release-0.2.1
+[0.2.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.1...release-0.2.2
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -159,6 +167,7 @@
 [#26]: https://github.com/evilgeniusgaming/everyday-heroes/issues/26
 [#27]: https://github.com/evilgeniusgaming/everyday-heroes/issues/27
 [#28]: https://github.com/evilgeniusgaming/everyday-heroes/issues/28
+[#29]: https://github.com/evilgeniusgaming/everyday-heroes/issues/29
 [#30]: https://github.com/evilgeniusgaming/everyday-heroes/issues/30
 [#31]: https://github.com/evilgeniusgaming/everyday-heroes/issues/31
 [#32]: https://github.com/evilgeniusgaming/everyday-heroes/issues/32
@@ -196,6 +205,7 @@
 [#71]: https://github.com/evilgeniusgaming/everyday-heroes/issues/71
 [#72]: https://github.com/evilgeniusgaming/everyday-heroes/issues/72
 [#73]: https://github.com/evilgeniusgaming/everyday-heroes/issues/73
+[#74]: https://github.com/evilgeniusgaming/everyday-heroes/issues/74
 [#75]: https://github.com/evilgeniusgaming/everyday-heroes/issues/75
 [#77]: https://github.com/evilgeniusgaming/everyday-heroes/issues/77
 [#78]: https://github.com/evilgeniusgaming/everyday-heroes/issues/78
@@ -206,6 +216,11 @@
 [#83]: https://github.com/evilgeniusgaming/everyday-heroes/issues/83
 [#84]: https://github.com/evilgeniusgaming/everyday-heroes/issues/84
 [#85]: https://github.com/evilgeniusgaming/everyday-heroes/issues/85
+[#87]: https://github.com/evilgeniusgaming/everyday-heroes/issues/87
 [#88]: https://github.com/evilgeniusgaming/everyday-heroes/issues/88
 [#89]: https://github.com/evilgeniusgaming/everyday-heroes/issues/89
 [#91]: https://github.com/evilgeniusgaming/everyday-heroes/issues/91
+[#98]: https://github.com/evilgeniusgaming/everyday-heroes/issues/98
+[#99]: https://github.com/evilgeniusgaming/everyday-heroes/issues/99
+[#101]: https://github.com/evilgeniusgaming/everyday-heroes/issues/101
+[#102]: https://github.com/evilgeniusgaming/everyday-heroes/issues/102
