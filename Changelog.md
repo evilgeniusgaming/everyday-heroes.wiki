@@ -2,6 +2,13 @@
 ## 0.3.0 (in progress)
 - [#1]: Add vehicle sheets
 
+## [0.2.3]
+- [#103]: Disable invalid links on locked actor sheets
+- [#105]: Adjust language of `TraitAdvancement` to remove reference to languages
+- [#106]: Move `validItemTypes` in advancements into config to support custom module types
+- [#107]: Fix bug causing sheets with multiple uncategorized types to fail to not load
+- [#108]: Implement custom Table of Contents compendium style for rules
+
 ## [0.2.2]
 - [#29]: Display plan & trick limit on Hero sheets, add limit data to archetype talents & multiclass feats
 - [#74]: Support changing HP on actor sheets using deltas (`-4` will subtract 4 hit points from current value)
@@ -57,48 +64,48 @@
 - [#55]: Move type-specific _pre socket handler logic into system data models
 
 ## [0.1.4]
-- [[#38]] Fix bug with belt-fed weapons being unable to use suppressive fire
-- [[#39]] Improve compendium support in v11
-- [[#41]] Add missing effect to add wisdom initiative ability to Sixth Sense
-- [[#42]] Fix advancement name for trades
-- [[#44]] Fix issue with display SVG images without explicit widths or heights for items
-- [[#45]] Fix issue with persona entries not being saves
+- [#38]: Fix bug with belt-fed weapons being unable to use suppressive fire
+- [#39]: Improve compendium support in v11
+- [#41]: Add missing effect to add wisdom initiative ability to Sixth Sense
+- [#42]: Fix advancement name for trades
+- [#44]: Fix issue with display SVG images without explicit widths or heights for items
+- [#45]: Fix issue with persona entries not being saves
 
 ## [0.1.3]
-- [[#34]] Add archetypes sections to free rules
-- [[#35]] Don't show first weapon mode hint in NPC weapon descriptions
-- [[#36]] Improve spacing & list styling in NPC weapon descriptions
+- [#34]: Add archetypes sections to free rules
+- [#35]: Don't show first weapon mode hint in NPC weapon descriptions
+- [#36]: Improve spacing & list styling in NPC weapon descriptions
 - Fix layout with health config control on Chrome
 - Remove links to Core Rulebook content from free classes
 
 ## [0.1.2]
-- [[#8]] Fix editor select dropdown being locked on locked sheets
-- [[#12]] Add ability override for damage on items & "No Ability" option for attacks
-- [[#19], [#30]] Add special movement types
-- [[#20]] Fix incorrect display of weapons with no damage on NPC sheets
-- [[#21]] Allow dice to be stepped beneath lowest denomination
-- [[#22]] Display half damage for swarm attacks
-- [[#23]] Add ability to override ability used with explosive attacks
-- [[#26]] Add ability to roll more than one influence die on tricks & add bonuses
-- [[#27]] Plans & tricks automatically set up resource consumption
-- [[#32]] Disable editing mode control on locked actor sheets
+- [#8]: Fix editor select dropdown being locked on locked sheets
+- [#12]: Add ability override for damage on items & "No Ability" option for attacks
+- [#19], [#30]: Add special movement types
+- [#20]: Fix incorrect display of weapons with no damage on NPC sheets
+- [#21]: Allow dice to be stepped beneath lowest denomination
+- [#22]: Display half damage for swarm attacks
+- [#23]: Add ability to override ability used with explosive attacks
+- [#26]: Add ability to roll more than one influence die on tricks & add bonuses
+- [#27]: Plans & tricks automatically set up resource consumption
+- [#32]: Disable editing mode control on locked actor sheets
 - Improve artwork for plans & tricks
 - Add save DCs for plans & tricks
 
 ## [0.1.1]
-- [[#7]] Fix issue with sheets not rendering if invalid units are provided
-- [[#9]] Remove long range on weapons when in burst mode
-- [[#10]] Add support minimum values on hit dice rolls
-- [[#13]] Add support for special senses on NPCs 
-- [[#13]] Add ability to remove equipment from equipment list
-- [[#13]] Fix issue with damage mod not showing all applicable bonuses
-- [[#13]] Improve layout of biography editor
-- [[#14]] Add support for recharge features on NPCs
-- [[#15]] Improve how thrown weapons display on NPC sheets
-- [[#15]] Add proper explosive display on NPC sheets
-- [[#15]] Fix bug preventing ammunition from being selected on NPC weapons
-- [[#17]] Add speed reduction when wearing awkward armor
-- [[#18]] Add support for formulas in DCs for inline enrichers
+- [#7]: Fix issue with sheets not rendering if invalid units are provided
+- [#9]: Remove long range on weapons when in burst mode
+- [#10]: Add support minimum values on hit dice rolls
+- [#13]: Add support for special senses on NPCs 
+- [#13]: Add ability to remove equipment from equipment list
+- [#13]: Fix issue with damage mod not showing all applicable bonuses
+- [#13]: Improve layout of biography editor
+- [#14]: Add support for recharge features on NPCs
+- [#15]: Improve how thrown weapons display on NPC sheets
+- [#15]: Add proper explosive display on NPC sheets
+- [#15]: Fix bug preventing ammunition from being selected on NPC weapons
+- [#17]: Add speed reduction when wearing awkward armor
+- [#18]: Add support for formulas in DCs for inline enrichers
 
 ## 0.1.0
 - Initial release of Everyday Heroes system
@@ -110,6 +117,7 @@
 - [#62]: Fix issue with Expect the Unexpected adding to defense bonus, not overriding it
 - [#73]: Add skill ability alternates
 - [#85]: Remove damage ability override for stunning weapons
+- [#108]: Implement custom Table of Contents compendium
 
 ## 1.3
 - [#24]: Adjust NPC weapons with proper targeting information (see "Bull", "Mammoth", swarms, vampires, & zombies)
@@ -127,8 +135,8 @@
 ## 1.2
 - Add v11 banner images for packs
 - Fix ability score increase on Misfit
-- [[#41]] Add effect to Sixth Sense to allow Wisdom to be used for initiative
-- [[#42]] Add missing advancement for profession special features
+- [#41]: Add effect to Sixth Sense to allow Wisdom to be used for initiative
+- [#42]: Add missing advancement for profession special features
 
 ## 1.1
 - Copy free content from system into Core Rulebook compendiums
@@ -145,6 +153,7 @@
 [0.2.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.5...release-0.2.0
 [0.2.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.0...release-0.2.1
 [0.2.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.1...release-0.2.2
+[0.2.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.2...release-0.2.3
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -224,3 +233,8 @@
 [#99]: https://github.com/evilgeniusgaming/everyday-heroes/issues/99
 [#101]: https://github.com/evilgeniusgaming/everyday-heroes/issues/101
 [#102]: https://github.com/evilgeniusgaming/everyday-heroes/issues/102
+[#103]: https://github.com/evilgeniusgaming/everyday-heroes/issues/103
+[#105]: https://github.com/evilgeniusgaming/everyday-heroes/issues/105
+[#106]: https://github.com/evilgeniusgaming/everyday-heroes/issues/106
+[#107]: https://github.com/evilgeniusgaming/everyday-heroes/issues/107
+[#108]: https://github.com/evilgeniusgaming/everyday-heroes/issues/108
