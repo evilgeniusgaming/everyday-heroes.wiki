@@ -2,8 +2,14 @@
 ## 0.3.0 (in progress)
 - [#1]: Add vehicle sheets
 
-## [0.2.3]
+## [0.2.4]
+- [#54]: Add initiative roll dialog to allow rolling with advantage or disadvantage
 - [#103]: Disable invalid links on locked actor sheets
+- [#110]: Advancements will no longer re-applied on character import
+- [#111]: Defense bonus will no longer be applied twice in v11
+- [#112]: Attack & recharge rolls will no longer be attributed to the wrong actor if a token is selected
+
+## [0.2.3]
 - [#105]: Adjust language of `TraitAdvancement` to remove reference to languages
 - [#106]: Move `validItemTypes` in advancements into config to support custom module types
 - [#107]: Fix bug causing sheets with multiple uncategorized types to fail to not load
@@ -113,11 +119,14 @@
 # Core Rulebook
 ## 1.4 (in progress)
 - [#1]: Add vehicles
+- [#29]: Add plan & trick limits to talents & feats
 - [#49]: Add missing Equipment Proficiency to "Raised by Assassins"
 - [#62]: Fix issue with Expect the Unexpected adding to defense bonus, not overriding it
 - [#73]: Add skill ability alternates
 - [#85]: Remove damage ability override for stunning weapons
+- [#98]: Make use of new weapon & armor icons
 - [#108]: Implement custom Table of Contents compendium
+- Add individual class descriptions to rules
 
 ## 1.3
 - [#24]: Adjust NPC weapons with proper targeting information (see "Bull", "Mammoth", swarms, vampires, & zombies)
@@ -154,6 +163,7 @@
 [0.2.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.0...release-0.2.1
 [0.2.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.1...release-0.2.2
 [0.2.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.2...release-0.2.3
+[0.2.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.3...release-0.2.4
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -196,6 +206,7 @@
 [#49]: https://github.com/evilgeniusgaming/everyday-heroes/issues/49
 [#50]: https://github.com/evilgeniusgaming/everyday-heroes/issues/50
 [#53]: https://github.com/evilgeniusgaming/everyday-heroes/issues/53
+[#54]: https://github.com/evilgeniusgaming/everyday-heroes/issues/54
 [#55]: https://github.com/evilgeniusgaming/everyday-heroes/issues/55
 [#56]: https://github.com/evilgeniusgaming/everyday-heroes/issues/56
 [#58]: https://github.com/evilgeniusgaming/everyday-heroes/issues/58
@@ -238,3 +249,6 @@
 [#106]: https://github.com/evilgeniusgaming/everyday-heroes/issues/106
 [#107]: https://github.com/evilgeniusgaming/everyday-heroes/issues/107
 [#108]: https://github.com/evilgeniusgaming/everyday-heroes/issues/108
+[#110]: https://github.com/evilgeniusgaming/everyday-heroes/issues/110
+[#111]: https://github.com/evilgeniusgaming/everyday-heroes/issues/111
+[#112]: https://github.com/evilgeniusgaming/everyday-heroes/issues/112
