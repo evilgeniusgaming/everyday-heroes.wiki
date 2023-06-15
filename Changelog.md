@@ -2,6 +2,9 @@
 ## 0.3.0 (in progress)
 - [#1]: Add vehicle sheets
 
+## [0.2.5]
+- [#114]: Can now perform inventory actions on unlocked sheets
+
 ## [0.2.4]
 - [#54]: Add initiative roll dialog to allow rolling with advantage or disadvantage
 - [#103]: Disable invalid links on locked actor sheets
@@ -164,6 +167,7 @@
 [0.2.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.1...release-0.2.2
 [0.2.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.2...release-0.2.3
 [0.2.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.3...release-0.2.4
+[0.2.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.4...release-0.2.5
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -252,3 +256,4 @@
 [#110]: https://github.com/evilgeniusgaming/everyday-heroes/issues/110
 [#111]: https://github.com/evilgeniusgaming/everyday-heroes/issues/111
 [#112]: https://github.com/evilgeniusgaming/everyday-heroes/issues/112
+[#114]: https://github.com/evilgeniusgaming/everyday-heroes/issues/114
