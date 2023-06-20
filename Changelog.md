@@ -1,6 +1,8 @@
 # Everyday Heroes System
 ## 0.3.0 (in progress)
-- [#1]: Add vehicle sheets
+- [#1]: Vehicle actor types & sheets
+- [#115]: Build tooling rebuilt into the new [Everyday Heroes Command Line Tool](https://github.com/evilgeniusgaming/tools)
+- [#116]: Titanic scale option added
 
 ## [0.2.5]
 - [#114]: Can now perform inventory actions on unlocked sheets
@@ -257,3 +259,5 @@
 [#111]: https://github.com/evilgeniusgaming/everyday-heroes/issues/111
 [#112]: https://github.com/evilgeniusgaming/everyday-heroes/issues/112
 [#114]: https://github.com/evilgeniusgaming/everyday-heroes/issues/114
+[#115]: https://github.com/evilgeniusgaming/everyday-heroes/issues/115
+[#116]: https://github.com/evilgeniusgaming/everyday-heroes/issues/116
