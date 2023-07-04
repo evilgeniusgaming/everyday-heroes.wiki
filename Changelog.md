@@ -3,6 +3,7 @@
 - [#1]: Vehicle actor types & sheets
 - [#115]: Build tooling rebuilt into the new [Everyday Heroes Command Line Tool](https://github.com/evilgeniusgaming/tools)
 - [#116]: Titanic scale option added
+- [#122]: Hit dice recovered now properly rounds up instead of down
 
 ## [0.2.5]
 - [#114]: Can now perform inventory actions on unlocked sheets
@@ -261,3 +262,4 @@
 [#114]: https://github.com/evilgeniusgaming/everyday-heroes/issues/114
 [#115]: https://github.com/evilgeniusgaming/everyday-heroes/issues/115
 [#116]: https://github.com/evilgeniusgaming/everyday-heroes/issues/116
+[#122]: https://github.com/evilgeniusgaming/everyday-heroes/issues/122
