@@ -1,8 +1,10 @@
 # Everyday Heroes System
 ## 0.3.0 (in progress)
 - [#1]: Vehicle actor types & sheets
+- [#100]: Actors are now grouped into categories in the creation dialog
 - [#115]: Build tooling rebuilt into the new [Everyday Heroes Command Line Tool](https://github.com/evilgeniusgaming/tools)
 - [#116]: Titanic scale option added
+- [#121]: Ammunition will no long default to having a -4 denomination modification
 - [#122]: Hit dice recovered now properly rounds up instead of down
 
 ## [0.2.5]
@@ -249,6 +251,7 @@
 [#91]: https://github.com/evilgeniusgaming/everyday-heroes/issues/91
 [#98]: https://github.com/evilgeniusgaming/everyday-heroes/issues/98
 [#99]: https://github.com/evilgeniusgaming/everyday-heroes/issues/99
+[#100]: https://github.com/evilgeniusgaming/everyday-heroes/issues/100
 [#101]: https://github.com/evilgeniusgaming/everyday-heroes/issues/101
 [#102]: https://github.com/evilgeniusgaming/everyday-heroes/issues/102
 [#103]: https://github.com/evilgeniusgaming/everyday-heroes/issues/103
@@ -262,4 +265,5 @@
 [#114]: https://github.com/evilgeniusgaming/everyday-heroes/issues/114
 [#115]: https://github.com/evilgeniusgaming/everyday-heroes/issues/115
 [#116]: https://github.com/evilgeniusgaming/everyday-heroes/issues/116
+[#121]: https://github.com/evilgeniusgaming/everyday-heroes/issues/121
 [#122]: https://github.com/evilgeniusgaming/everyday-heroes/issues/122
