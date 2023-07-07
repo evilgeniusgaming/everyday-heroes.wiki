@@ -6,6 +6,7 @@
 - [#116]: Titanic scale option added
 - [#121]: Ammunition will no long default to having a -4 denomination modification
 - [#122]: Hit dice recovered now properly rounds up instead of down
+- [#124]: Rural Family background description now has line break in correct spot
 
 ## [0.2.5]
 - [#114]: Can now perform inventory actions on unlocked sheets
@@ -134,6 +135,9 @@
 - [#85]: Remove damage ability override for stunning weapons
 - [#98]: Make use of new weapon & armor icons
 - [#108]: Implement custom Table of Contents compendium
+- [#120]: Master now displays correct talents at level 3
+- [#123]: Technophile background now offers Mechanics rather than Medicine
+- [#124]: Rural Family background description now has line break in correct spot
 - Add individual class descriptions to rules
 
 ## 1.3
@@ -265,5 +269,8 @@
 [#114]: https://github.com/evilgeniusgaming/everyday-heroes/issues/114
 [#115]: https://github.com/evilgeniusgaming/everyday-heroes/issues/115
 [#116]: https://github.com/evilgeniusgaming/everyday-heroes/issues/116
+[#120]: https://github.com/evilgeniusgaming/everyday-heroes/issues/120
 [#121]: https://github.com/evilgeniusgaming/everyday-heroes/issues/121
 [#122]: https://github.com/evilgeniusgaming/everyday-heroes/issues/122
+[#123]: https://github.com/evilgeniusgaming/everyday-heroes/issues/123
+[#124]: https://github.com/evilgeniusgaming/everyday-heroes/issues/124
