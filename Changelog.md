@@ -1,12 +1,15 @@
 # Everyday Heroes System
 ## 0.3.0 (in progress)
 - [#1]: Vehicle actor types & sheets
+- [#93]: Item type for clothing added
 - [#100]: Actors are now grouped into categories in the creation dialog
 - [#115]: Build tooling rebuilt into the new [Everyday Heroes Command Line Tool](https://github.com/evilgeniusgaming/tools)
 - [#116]: Titanic scale option added
 - [#121]: Ammunition will no long default to having a -4 denomination modification
 - [#122]: Hit dice recovered now properly rounds up instead of down
 - [#124]: Rural Family background description now has line break in correct spot
+- [#126]: NPC weapons will now be equipped properly when added
+- [#127], [#128]: `DocumentContextField` & `LocalDocumentField` added to improve internal data usability
 
 ## [0.2.5]
 - [#114]: Can now perform inventory actions on unlocked sheets
@@ -253,6 +256,7 @@
 [#88]: https://github.com/evilgeniusgaming/everyday-heroes/issues/88
 [#89]: https://github.com/evilgeniusgaming/everyday-heroes/issues/89
 [#91]: https://github.com/evilgeniusgaming/everyday-heroes/issues/91
+[#93]: https://github.com/evilgeniusgaming/everyday-heroes/issues/93
 [#98]: https://github.com/evilgeniusgaming/everyday-heroes/issues/98
 [#99]: https://github.com/evilgeniusgaming/everyday-heroes/issues/99
 [#100]: https://github.com/evilgeniusgaming/everyday-heroes/issues/100
@@ -274,3 +278,6 @@
 [#122]: https://github.com/evilgeniusgaming/everyday-heroes/issues/122
 [#123]: https://github.com/evilgeniusgaming/everyday-heroes/issues/123
 [#124]: https://github.com/evilgeniusgaming/everyday-heroes/issues/124
+[#126]: https://github.com/evilgeniusgaming/everyday-heroes/issues/126
+[#127]: https://github.com/evilgeniusgaming/everyday-heroes/issues/127
+[#128]: https://github.com/evilgeniusgaming/everyday-heroes/issues/128
