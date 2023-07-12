@@ -135,8 +135,13 @@
 - Initial release of Everyday Heroes system
 
 # Core Rulebook
-## 1.4 (in progress)
+## 1.5
 - [#1]: Add vehicles
+- [#120]: Master now displays correct talents at level 3
+- [#123]: Technophile background now offers Mechanics rather than Medicine
+- [#124]: Rural Family background description now has line break in correct spot
+
+## 1.4
 - [#29]: Add plan & trick limits to talents & feats
 - [#49]: Add missing Equipment Proficiency to "Raised by Assassins"
 - [#62]: Fix issue with Expect the Unexpected adding to defense bonus, not overriding it
@@ -144,9 +149,6 @@
 - [#85]: Remove damage ability override for stunning weapons
 - [#98]: Make use of new weapon & armor icons
 - [#108]: Implement custom Table of Contents compendium
-- [#120]: Master now displays correct talents at level 3
-- [#123]: Technophile background now offers Mechanics rather than Medicine
-- [#124]: Rural Family background description now has line break in correct spot
 - Add individual class descriptions to rules
 
 ## 1.3
