@@ -1,5 +1,5 @@
 # Everyday Heroes System
-## 0.3.0 (in progress)
+## [0.3.0]
 - [#1]: Vehicle actor types & sheets
 - [#93]: Item type for clothing added
 - [#97]: Vehicle modifications added
@@ -186,6 +186,7 @@
 [0.2.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.2...release-0.2.3
 [0.2.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.3...release-0.2.4
 [0.2.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.4...release-0.2.5
+[0.3.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.5...release-0.3.0
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
