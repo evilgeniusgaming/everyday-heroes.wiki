@@ -2,14 +2,17 @@
 ## 0.3.0 (in progress)
 - [#1]: Vehicle actor types & sheets
 - [#93]: Item type for clothing added
+- [#97]: Vehicle modifications added
 - [#100]: Actors are now grouped into categories in the creation dialog
 - [#104]: Hit die denomination can now be changed by active effects
 - [#115]: Build tooling rebuilt into the new [Everyday Heroes Command Line Tool](https://github.com/evilgeniusgaming/tools)
 - [#116]: Titanic scale option added
+- [#118]: NPC weapons use "spaces" for range rather than "feet" on titanic monsters
 - [#119]: NPC weapons can now set their activation type (action or bonus action)
 - [#121]: Ammunition will no long default to having a -4 denomination modification
 - [#122]: Hit dice recovered now properly rounds up instead of down
 - [#124]: Rural Family background description now has line break in correct spot
+- [#125]: Length units now are properly displayed on item details tab
 - [#126]: NPC weapons will now be equipped properly when added
 - [#127], [#128]: `DocumentContextField` & `LocalDocumentField` added to improve internal data usability
 - [#130]: Active effects on v10 will no longer display "Unknown" source or throw a compatibility warning on v11
@@ -260,6 +263,7 @@
 [#89]: https://github.com/evilgeniusgaming/everyday-heroes/issues/89
 [#91]: https://github.com/evilgeniusgaming/everyday-heroes/issues/91
 [#93]: https://github.com/evilgeniusgaming/everyday-heroes/issues/93
+[#97]: https://github.com/evilgeniusgaming/everyday-heroes/issues/97
 [#98]: https://github.com/evilgeniusgaming/everyday-heroes/issues/98
 [#99]: https://github.com/evilgeniusgaming/everyday-heroes/issues/99
 [#100]: https://github.com/evilgeniusgaming/everyday-heroes/issues/100
@@ -277,12 +281,14 @@
 [#114]: https://github.com/evilgeniusgaming/everyday-heroes/issues/114
 [#115]: https://github.com/evilgeniusgaming/everyday-heroes/issues/115
 [#116]: https://github.com/evilgeniusgaming/everyday-heroes/issues/116
+[#118]: https://github.com/evilgeniusgaming/everyday-heroes/issues/118
 [#119]: https://github.com/evilgeniusgaming/everyday-heroes/issues/119
 [#120]: https://github.com/evilgeniusgaming/everyday-heroes/issues/120
 [#121]: https://github.com/evilgeniusgaming/everyday-heroes/issues/121
 [#122]: https://github.com/evilgeniusgaming/everyday-heroes/issues/122
 [#123]: https://github.com/evilgeniusgaming/everyday-heroes/issues/123
 [#124]: https://github.com/evilgeniusgaming/everyday-heroes/issues/124
+[#125]: https://github.com/evilgeniusgaming/everyday-heroes/issues/125
 [#126]: https://github.com/evilgeniusgaming/everyday-heroes/issues/126
 [#127]: https://github.com/evilgeniusgaming/everyday-heroes/issues/127
 [#128]: https://github.com/evilgeniusgaming/everyday-heroes/issues/128
