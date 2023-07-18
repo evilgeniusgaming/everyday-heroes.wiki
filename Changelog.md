@@ -1,4 +1,14 @@
 # Everyday Heroes System
+## 0.3.1 (in progress)
+- [#136]: Vehicle Damage table icon is more legible
+- [#137]: Weapon modes can be selected once more
+- [#138]: "Attempt Medical Care" button in short rest dialog now functions
+- [#139]: Scale values once again present in roll data
+- [#140]: Dragging unowned character to vehicle should no longer throw permissions error
+- [#141]: Skill rolls will properly handle additional roll configuration options
+- [#142]: Vehicles will no longer throw error when they roll initiative
+- [#143]: Vehicles will now be proper scale upon creation
+
 ## [0.3.0]
 - [#1]: Vehicle actor types & sheets
 - [#93]: Item type for clothing added
@@ -135,6 +145,9 @@
 - Initial release of Everyday Heroes system
 
 # Core Rulebook
+## 1.6 (in progress)
+- [#136]: Vehicle Damage table icon is more legible
+
 ## 1.5
 - [#1]: Add vehicles
 - [#120]: Master now displays correct talents at level 3
@@ -296,3 +309,11 @@
 [#127]: https://github.com/evilgeniusgaming/everyday-heroes/issues/127
 [#128]: https://github.com/evilgeniusgaming/everyday-heroes/issues/128
 [#130]: https://github.com/evilgeniusgaming/everyday-heroes/issues/130
+[#136]: https://github.com/evilgeniusgaming/everyday-heroes/issues/136
+[#137]: https://github.com/evilgeniusgaming/everyday-heroes/issues/137
+[#138]: https://github.com/evilgeniusgaming/everyday-heroes/issues/138
+[#139]: https://github.com/evilgeniusgaming/everyday-heroes/issues/139
+[#140]: https://github.com/evilgeniusgaming/everyday-heroes/issues/140
+[#141]: https://github.com/evilgeniusgaming/everyday-heroes/issues/141
+[#142]: https://github.com/evilgeniusgaming/everyday-heroes/issues/142
+[#143]: https://github.com/evilgeniusgaming/everyday-heroes/issues/143
