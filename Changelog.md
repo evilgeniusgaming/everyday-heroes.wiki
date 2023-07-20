@@ -1,5 +1,7 @@
 # Everyday Heroes System
 ## 0.3.1 (in progress)
+- [#40]: Suppressive fire templates can now be easily placed when used
+- [#134]: Vehicle damage saves can be rolled from the context menu of damage chat messages
 - [#136]: Vehicle Damage table icon is more legible
 - [#137]: Weapon modes can be selected once more
 - [#138]: "Attempt Medical Care" button in short rest dialog now functions
@@ -234,6 +236,7 @@
 [#37]: https://github.com/evilgeniusgaming/everyday-heroes/issues/37
 [#38]: https://github.com/evilgeniusgaming/everyday-heroes/issues/38
 [#39]: https://github.com/evilgeniusgaming/everyday-heroes/issues/39
+[#40]: https://github.com/evilgeniusgaming/everyday-heroes/issues/40
 [#41]: https://github.com/evilgeniusgaming/everyday-heroes/issues/41
 [#42]: https://github.com/evilgeniusgaming/everyday-heroes/issues/42
 [#43]: https://github.com/evilgeniusgaming/everyday-heroes/issues/43
@@ -309,6 +312,7 @@
 [#127]: https://github.com/evilgeniusgaming/everyday-heroes/issues/127
 [#128]: https://github.com/evilgeniusgaming/everyday-heroes/issues/128
 [#130]: https://github.com/evilgeniusgaming/everyday-heroes/issues/130
+[#134]: https://github.com/evilgeniusgaming/everyday-heroes/issues/134
 [#136]: https://github.com/evilgeniusgaming/everyday-heroes/issues/136
 [#137]: https://github.com/evilgeniusgaming/everyday-heroes/issues/137
 [#138]: https://github.com/evilgeniusgaming/everyday-heroes/issues/138
