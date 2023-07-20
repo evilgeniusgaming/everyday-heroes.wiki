@@ -1,5 +1,5 @@
 # Everyday Heroes System
-## 0.3.1 (in progress)
+## [0.3.1]
 - [#40]: Suppressive fire templates can now be easily placed when used
 - [#134]: Vehicle damage saves can be rolled from the context menu of damage chat messages
 - [#136]: Vehicle Damage table icon is more legible
@@ -204,6 +204,7 @@
 [0.2.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.3...release-0.2.4
 [0.2.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.4...release-0.2.5
 [0.3.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.5...release-0.3.0
+[0.3.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.0...release-0.3.1
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
