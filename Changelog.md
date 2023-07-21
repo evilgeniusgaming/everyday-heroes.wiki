@@ -1,4 +1,9 @@
 # Everyday Heroes System
+## [0.3.2]
+- [#146]: Plan & Trick limit effects changed to "add" to avoid conflict with multi-class feats
+- [#144, #145, #147]: Adding advancements should no longer trigger a race condition
+- [#148]: `ItemGrantFlow` should no longer throw a deprecation warning
+
 ## [0.3.1]
 - [#40]: Suppressive fire templates can now be easily placed when used
 - [#134]: Vehicle damage saves can be rolled from the context menu of damage chat messages
@@ -149,6 +154,7 @@
 # Core Rulebook
 ## 1.6 (in progress)
 - [#136]: Vehicle Damage table icon is more legible
+- [#146]: Plan & Trick limit effects changed to "add" to avoid conflict with multi-class feats
 
 ## 1.5
 - [#1]: Add vehicles
@@ -205,6 +211,7 @@
 [0.2.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.4...release-0.2.5
 [0.3.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.2.5...release-0.3.0
 [0.3.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.0...release-0.3.1
+[0.3.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.1...release-0.3.2
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -322,3 +329,8 @@
 [#141]: https://github.com/evilgeniusgaming/everyday-heroes/issues/141
 [#142]: https://github.com/evilgeniusgaming/everyday-heroes/issues/142
 [#143]: https://github.com/evilgeniusgaming/everyday-heroes/issues/143
+[#144]: https://github.com/evilgeniusgaming/everyday-heroes/issues/144
+[#145]: https://github.com/evilgeniusgaming/everyday-heroes/issues/145
+[#146]: https://github.com/evilgeniusgaming/everyday-heroes/issues/146
+[#147]: https://github.com/evilgeniusgaming/everyday-heroes/issues/147
+[#148]: https://github.com/evilgeniusgaming/everyday-heroes/issues/147
