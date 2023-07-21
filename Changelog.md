@@ -1,7 +1,7 @@
 # Everyday Heroes System
 ## [0.3.2]
 - [#146]: Plan & Trick limit effects changed to "add" to avoid conflict with multi-class feats
-- [#144, #145, #147]: Adding advancements should no longer trigger a race condition
+- [#144], [#145], [#147]: Adding advancements should no longer trigger a race condition
 - [#148]: `ItemGrantFlow` should no longer throw a deprecation warning
 
 ## [0.3.1]
