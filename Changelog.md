@@ -155,6 +155,7 @@
 ## 1.6 (in progress)
 - [#136]: Vehicle Damage table icon is more legible
 - [#146]: Plan & Trick limit effects changed to "add" to avoid conflict with multi-class feats
+- [#151]: NPC token names should now match their actor names
 
 ## 1.5
 - [#1]: Add vehicles
@@ -333,4 +334,5 @@
 [#145]: https://github.com/evilgeniusgaming/everyday-heroes/issues/145
 [#146]: https://github.com/evilgeniusgaming/everyday-heroes/issues/146
 [#147]: https://github.com/evilgeniusgaming/everyday-heroes/issues/147
-[#148]: https://github.com/evilgeniusgaming/everyday-heroes/issues/147
+[#148]: https://github.com/evilgeniusgaming/everyday-heroes/issues/148
+[#151]: https://github.com/evilgeniusgaming/everyday-heroes/issues/151
