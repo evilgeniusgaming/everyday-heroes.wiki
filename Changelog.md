@@ -1,4 +1,16 @@
 # Everyday Heroes System
+## 0.4.0 (in progress)
+- [#94]: Core status effects have been replaced with system-specific conditions
+- [#95]: Conditions can now be added, removed, and viewed on character sheets
+- [#96], [#109]: New item type representing conditions added which automatically applies active effects to actor when condition is set
+- [#117]: Cinematic actions have been added to NPCs
+- [#131], [#132]: Max hit points & movement multiplier fields added to be targeted by active effects
+- [#153], [#154]: Issues with item properties on module items & item variants fixed
+- [#163], [#164]: Per round and per encounter limited uses added and they now track properly during combat
+- [#165]: Convenience controls for adding features to NPCs have been added when in editing mode
+- [#166], [#168]: NPC weapons & explosives can now have limited number of uses
+- [#167]: Items can now consume uses of another item
+
 ## [0.3.2]
 - [#146]: Plan & Trick limit effects changed to "add" to avoid conflict with multi-class feats
 - [#144], [#145], [#147]: Adding advancements should no longer trigger a race condition
@@ -291,6 +303,9 @@
 [#89]: https://github.com/evilgeniusgaming/everyday-heroes/issues/89
 [#91]: https://github.com/evilgeniusgaming/everyday-heroes/issues/91
 [#93]: https://github.com/evilgeniusgaming/everyday-heroes/issues/93
+[#94]: https://github.com/evilgeniusgaming/everyday-heroes/issues/94
+[#95]: https://github.com/evilgeniusgaming/everyday-heroes/issues/95
+[#96]: https://github.com/evilgeniusgaming/everyday-heroes/issues/96
 [#97]: https://github.com/evilgeniusgaming/everyday-heroes/issues/97
 [#98]: https://github.com/evilgeniusgaming/everyday-heroes/issues/98
 [#99]: https://github.com/evilgeniusgaming/everyday-heroes/issues/99
@@ -303,12 +318,14 @@
 [#106]: https://github.com/evilgeniusgaming/everyday-heroes/issues/106
 [#107]: https://github.com/evilgeniusgaming/everyday-heroes/issues/107
 [#108]: https://github.com/evilgeniusgaming/everyday-heroes/issues/108
+[#109]: https://github.com/evilgeniusgaming/everyday-heroes/issues/109
 [#110]: https://github.com/evilgeniusgaming/everyday-heroes/issues/110
 [#111]: https://github.com/evilgeniusgaming/everyday-heroes/issues/111
 [#112]: https://github.com/evilgeniusgaming/everyday-heroes/issues/112
 [#114]: https://github.com/evilgeniusgaming/everyday-heroes/issues/114
 [#115]: https://github.com/evilgeniusgaming/everyday-heroes/issues/115
 [#116]: https://github.com/evilgeniusgaming/everyday-heroes/issues/116
+[#117]: https://github.com/evilgeniusgaming/everyday-heroes/issues/117
 [#118]: https://github.com/evilgeniusgaming/everyday-heroes/issues/118
 [#119]: https://github.com/evilgeniusgaming/everyday-heroes/issues/119
 [#120]: https://github.com/evilgeniusgaming/everyday-heroes/issues/120
@@ -321,6 +338,8 @@
 [#127]: https://github.com/evilgeniusgaming/everyday-heroes/issues/127
 [#128]: https://github.com/evilgeniusgaming/everyday-heroes/issues/128
 [#130]: https://github.com/evilgeniusgaming/everyday-heroes/issues/130
+[#131]: https://github.com/evilgeniusgaming/everyday-heroes/issues/131
+[#132]: https://github.com/evilgeniusgaming/everyday-heroes/issues/132
 [#134]: https://github.com/evilgeniusgaming/everyday-heroes/issues/134
 [#136]: https://github.com/evilgeniusgaming/everyday-heroes/issues/136
 [#137]: https://github.com/evilgeniusgaming/everyday-heroes/issues/137
@@ -336,3 +355,11 @@
 [#147]: https://github.com/evilgeniusgaming/everyday-heroes/issues/147
 [#148]: https://github.com/evilgeniusgaming/everyday-heroes/issues/148
 [#151]: https://github.com/evilgeniusgaming/everyday-heroes/issues/151
+[#153]: https://github.com/evilgeniusgaming/everyday-heroes/issues/153
+[#154]: https://github.com/evilgeniusgaming/everyday-heroes/issues/154
+[#163]: https://github.com/evilgeniusgaming/everyday-heroes/issues/163
+[#164]: https://github.com/evilgeniusgaming/everyday-heroes/issues/164
+[#165]: https://github.com/evilgeniusgaming/everyday-heroes/issues/165
+[#166]: https://github.com/evilgeniusgaming/everyday-heroes/issues/166
+[#167]: https://github.com/evilgeniusgaming/everyday-heroes/issues/167
+[#168]: https://github.com/evilgeniusgaming/everyday-heroes/issues/168
