@@ -10,6 +10,8 @@
 - [#165]: Convenience controls for adding features to NPCs have been added when in editing mode
 - [#166], [#168]: NPC weapons & explosives can now have limited number of uses
 - [#167]: Items can now consume uses of another item
+- [#169]: Turn/Round/Encounter recovery periods can no longer be used for resource recovery
+- [#170]: Weapons added to titanic NPCs will now have their range & reach properly converted
 
 ## [0.3.2]
 - [#146]: Plan & Trick limit effects changed to "add" to avoid conflict with multi-class feats
@@ -363,3 +365,5 @@
 [#166]: https://github.com/evilgeniusgaming/everyday-heroes/issues/166
 [#167]: https://github.com/evilgeniusgaming/everyday-heroes/issues/167
 [#168]: https://github.com/evilgeniusgaming/everyday-heroes/issues/168
+[#169]: https://github.com/evilgeniusgaming/everyday-heroes/issues/169
+[#170]: https://github.com/evilgeniusgaming/everyday-heroes/issues/170
