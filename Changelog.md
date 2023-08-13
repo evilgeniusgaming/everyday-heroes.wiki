@@ -1,4 +1,9 @@
 # Everyday Heroes System
+## [0.4.2]
+- [#173] Status IDs should not be properly added to effects on custom Condition items
+- [#174] Auto-generated condition effects should now have proper names with levels
+- [#175] Newly created Condition items should now auto-generate an effect
+
 ## [0.4.1]
 - [#171] Weapons should now display attack & damage buttons
 - [#172] Suppressive fire template should now be placeable in v10
@@ -233,6 +238,7 @@
 [0.3.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.1...release-0.3.2
 [0.4.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.2...release-0.4.0
 [0.4.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.0...release-0.4.1
+[0.4.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.1...release-0.4.2
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -375,3 +381,6 @@
 [#170]: https://github.com/evilgeniusgaming/everyday-heroes/issues/170
 [#171]: https://github.com/evilgeniusgaming/everyday-heroes/issues/171
 [#172]: https://github.com/evilgeniusgaming/everyday-heroes/issues/172
+[#173]: https://github.com/evilgeniusgaming/everyday-heroes/issues/173
+[#174]: https://github.com/evilgeniusgaming/everyday-heroes/issues/174
+[#175]: https://github.com/evilgeniusgaming/everyday-heroes/issues/175
