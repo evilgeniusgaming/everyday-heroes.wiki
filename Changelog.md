@@ -1,4 +1,8 @@
 # Everyday Heroes System
+## [0.4.1]
+- [#171] Weapons should now display attack & damage buttons
+- [#172] Suppressive fire template should now be placeable in v10
+
 ## [0.4.0]
 - [#94]: Core status effects have been replaced with system-specific conditions
 - [#95]: Conditions can now be added, removed, and viewed on character sheets
@@ -228,6 +232,7 @@
 [0.3.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.0...release-0.3.1
 [0.3.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.1...release-0.3.2
 [0.4.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.2...release-0.4.0
+[0.4.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.0...release-0.4.1
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -368,3 +373,5 @@
 [#168]: https://github.com/evilgeniusgaming/everyday-heroes/issues/168
 [#169]: https://github.com/evilgeniusgaming/everyday-heroes/issues/169
 [#170]: https://github.com/evilgeniusgaming/everyday-heroes/issues/170
+[#171]: https://github.com/evilgeniusgaming/everyday-heroes/issues/171
+[#172]: https://github.com/evilgeniusgaming/everyday-heroes/issues/172
