@@ -1,4 +1,12 @@
 # Everyday Heroes System
+## [0.4.3]
+- [#133] Driver's link to vehicle will be removed when duplicating driver
+- [#176] Effect icons on conditions will now change when condition icon is changed
+- [#179] Tracking `attributes.defense` in combat tracker will no longer display bad value for heroes
+- [#180] Death saves can be rolled again
+- [#181] Defeated condition will no longer pile up on actor when using the button in the combat tracker
+- [#182] Failing three death saves on heroes or going to 0 hp on NPCs will automatically set defeated status
+
 ## [0.4.2]
 - [#173] Status IDs should not be properly added to effects on custom Condition items
 - [#174] Auto-generated condition effects should now have proper names with levels
@@ -239,6 +247,7 @@
 [0.4.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.3.2...release-0.4.0
 [0.4.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.0...release-0.4.1
 [0.4.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.1...release-0.4.2
+[0.4.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.2...release-0.4.3
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -354,6 +363,7 @@
 [#130]: https://github.com/evilgeniusgaming/everyday-heroes/issues/130
 [#131]: https://github.com/evilgeniusgaming/everyday-heroes/issues/131
 [#132]: https://github.com/evilgeniusgaming/everyday-heroes/issues/132
+[#133]: https://github.com/evilgeniusgaming/everyday-heroes/issues/133
 [#134]: https://github.com/evilgeniusgaming/everyday-heroes/issues/134
 [#136]: https://github.com/evilgeniusgaming/everyday-heroes/issues/136
 [#137]: https://github.com/evilgeniusgaming/everyday-heroes/issues/137
@@ -384,3 +394,8 @@
 [#173]: https://github.com/evilgeniusgaming/everyday-heroes/issues/173
 [#174]: https://github.com/evilgeniusgaming/everyday-heroes/issues/174
 [#175]: https://github.com/evilgeniusgaming/everyday-heroes/issues/175
+[#176]: https://github.com/evilgeniusgaming/everyday-heroes/issues/176
+[#179]: https://github.com/evilgeniusgaming/everyday-heroes/issues/179
+[#180]: https://github.com/evilgeniusgaming/everyday-heroes/issues/180
+[#181]: https://github.com/evilgeniusgaming/everyday-heroes/issues/181
+[#182]: https://github.com/evilgeniusgaming/everyday-heroes/issues/182
