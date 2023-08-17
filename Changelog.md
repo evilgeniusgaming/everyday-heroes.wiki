@@ -182,6 +182,7 @@
 ## 0.1.0
 - Initial release of Everyday Heroes system
 
+
 # Core Rulebook
 ## 1.6 (in progress)
 - [#136]: Vehicle Damage table icon is more legible
@@ -229,6 +230,17 @@
 
 ## 1.0
 - Initial release of core rulebook
+
+
+# The Crow
+## 1.0
+- Initial release of The Crow
+
+
+# Escape from New York
+## 1.0
+- Initial release of Escape from New York
+
 
 [0.1.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.0...release-0.1.1
 [0.1.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.1...release-0.1.2
