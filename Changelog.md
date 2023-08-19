@@ -1,20 +1,26 @@
 # Everyday Heroes System
+## [0.4.4]
+- [#183]: Max HP should now increase when hit dice denomination is changed through an active effect
+- [#184]: Tag inputs will now properly save on items
+- [#185]: Long lists of `ItemGrant` advancements on item sheets will now wrap rather than overflowing
+- [#187]: NPC weapons that have a chat description but no damage will now display `Hit:` between to hit section and chat message
+
 ## [0.4.3]
-- [#133] Driver's link to vehicle will be removed when duplicating driver
-- [#176] Effect icons on conditions will now change when condition icon is changed
-- [#179] Tracking `attributes.defense` in combat tracker will no longer display bad value for heroes
-- [#180] Death saves can be rolled again
-- [#181] Defeated condition will no longer pile up on actor when using the button in the combat tracker
-- [#182] Failing three death saves on heroes or going to 0 hp on NPCs will automatically set defeated status
+- [#133]: Driver's link to vehicle will be removed when duplicating driver
+- [#176]: Effect icons on conditions will now change when condition icon is changed
+- [#179]: Tracking `attributes.defense` in combat tracker will no longer display bad value for heroes
+- [#180]: Death saves can be rolled again
+- [#181]: Defeated condition will no longer pile up on actor when using the button in the combat tracker
+- [#182]: Failing three death saves on heroes or going to 0 hp on NPCs will automatically set defeated status
 
 ## [0.4.2]
-- [#173] Status IDs should not be properly added to effects on custom Condition items
-- [#174] Auto-generated condition effects should now have proper names with levels
-- [#175] Newly created Condition items should now auto-generate an effect
+- [#173]: Status IDs should not be properly added to effects on custom Condition items
+- [#174]: Auto-generated condition effects should now have proper names with levels
+- [#175]: Newly created Condition items should now auto-generate an effect
 
 ## [0.4.1]
-- [#171] Weapons should now display attack & damage buttons
-- [#172] Suppressive fire template should now be placeable in v10
+- [#171]: Weapons should now display attack & damage buttons
+- [#172]: Suppressive fire template should now be placeable in v10
 
 ## [0.4.0]
 - [#94]: Core status effects have been replaced with system-specific conditions
@@ -260,6 +266,7 @@
 [0.4.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.0...release-0.4.1
 [0.4.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.1...release-0.4.2
 [0.4.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.2...release-0.4.3
+[0.4.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.3...release-0.4.4
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -411,3 +418,7 @@
 [#180]: https://github.com/evilgeniusgaming/everyday-heroes/issues/180
 [#181]: https://github.com/evilgeniusgaming/everyday-heroes/issues/181
 [#182]: https://github.com/evilgeniusgaming/everyday-heroes/issues/182
+[#183]: https://github.com/evilgeniusgaming/everyday-heroes/issues/183
+[#184]: https://github.com/evilgeniusgaming/everyday-heroes/issues/184
+[#185]: https://github.com/evilgeniusgaming/everyday-heroes/issues/185
+[#187]: https://github.com/evilgeniusgaming/everyday-heroes/issues/187
