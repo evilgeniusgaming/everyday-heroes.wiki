@@ -424,3 +424,4 @@
 [#184]: https://github.com/evilgeniusgaming/everyday-heroes/issues/184
 [#185]: https://github.com/evilgeniusgaming/everyday-heroes/issues/185
 [#187]: https://github.com/evilgeniusgaming/everyday-heroes/issues/187
+[#196]: https://github.com/evilgeniusgaming/everyday-heroes/issues/196
