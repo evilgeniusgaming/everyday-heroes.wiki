@@ -1,4 +1,13 @@
 # Everyday Heroes System
+## 0.5.0 (in progress)
+- [#76]: Actors can now have multiple places in initiative
+- [#90], [#177]: Active effects interface will now display information on targeted field, validate user input, and support custom inputs where required
+- [#150]: Active effects targeting formulas now have custom handling for more intuitive behavior
+- [#189]: Initiative configuration interface allows for easy customization of bonus and turn counts
+- [#190]: Rolling API has been updated to better support multiple rolls
+- [#191]: Token image should now match portrait image on creation of new actor
+- [#193]: Initiative should now take minimum ability check proficiency into account
+
 ## [0.4.4]
 - [#183]: Max HP should now increase when hit dice denomination is changed through an active effect
 - [#184]: Tag inputs will now properly save on items
@@ -190,6 +199,9 @@
 
 
 # Core Rulebook
+## 1.7 (in progress)
+- [#76]: Certain NPCs (such as God From Beyond) will now support multiple places in initiative
+
 ## 1.6
 - [#136]: Vehicle Damage table icon is more legible
 - [#146]: Plan & Trick limit effects changed to "add" to avoid conflict with multi-class feats
@@ -241,6 +253,9 @@
 
 
 # The Crow
+## 1.2 (in progress)
+- [#76]: Vee now has two turns during a round
+
 ## 1.1
 - Initial release of The Crow
 
@@ -333,6 +348,7 @@
 [#73]: https://github.com/evilgeniusgaming/everyday-heroes/issues/73
 [#74]: https://github.com/evilgeniusgaming/everyday-heroes/issues/74
 [#75]: https://github.com/evilgeniusgaming/everyday-heroes/issues/75
+[#76]: https://github.com/evilgeniusgaming/everyday-heroes/issues/76
 [#77]: https://github.com/evilgeniusgaming/everyday-heroes/issues/77
 [#78]: https://github.com/evilgeniusgaming/everyday-heroes/issues/78
 [#79]: https://github.com/evilgeniusgaming/everyday-heroes/issues/79
@@ -345,6 +361,7 @@
 [#87]: https://github.com/evilgeniusgaming/everyday-heroes/issues/87
 [#88]: https://github.com/evilgeniusgaming/everyday-heroes/issues/88
 [#89]: https://github.com/evilgeniusgaming/everyday-heroes/issues/89
+[#90]: https://github.com/evilgeniusgaming/everyday-heroes/issues/90
 [#91]: https://github.com/evilgeniusgaming/everyday-heroes/issues/91
 [#93]: https://github.com/evilgeniusgaming/everyday-heroes/issues/93
 [#94]: https://github.com/evilgeniusgaming/everyday-heroes/issues/94
@@ -399,6 +416,7 @@
 [#146]: https://github.com/evilgeniusgaming/everyday-heroes/issues/146
 [#147]: https://github.com/evilgeniusgaming/everyday-heroes/issues/147
 [#148]: https://github.com/evilgeniusgaming/everyday-heroes/issues/148
+[#150]: https://github.com/evilgeniusgaming/everyday-heroes/issues/150
 [#151]: https://github.com/evilgeniusgaming/everyday-heroes/issues/151
 [#153]: https://github.com/evilgeniusgaming/everyday-heroes/issues/153
 [#154]: https://github.com/evilgeniusgaming/everyday-heroes/issues/154
@@ -416,6 +434,7 @@
 [#174]: https://github.com/evilgeniusgaming/everyday-heroes/issues/174
 [#175]: https://github.com/evilgeniusgaming/everyday-heroes/issues/175
 [#176]: https://github.com/evilgeniusgaming/everyday-heroes/issues/176
+[#177]: https://github.com/evilgeniusgaming/everyday-heroes/issues/177
 [#179]: https://github.com/evilgeniusgaming/everyday-heroes/issues/179
 [#180]: https://github.com/evilgeniusgaming/everyday-heroes/issues/180
 [#181]: https://github.com/evilgeniusgaming/everyday-heroes/issues/181
@@ -424,4 +443,9 @@
 [#184]: https://github.com/evilgeniusgaming/everyday-heroes/issues/184
 [#185]: https://github.com/evilgeniusgaming/everyday-heroes/issues/185
 [#187]: https://github.com/evilgeniusgaming/everyday-heroes/issues/187
+[#189]: https://github.com/evilgeniusgaming/everyday-heroes/issues/189
+[#190]: https://github.com/evilgeniusgaming/everyday-heroes/issues/190
+[#191]: https://github.com/evilgeniusgaming/everyday-heroes/issues/191
+[#193]: https://github.com/evilgeniusgaming/everyday-heroes/issues/193
+[#194]: https://github.com/evilgeniusgaming/everyday-heroes/issues/194
 [#196]: https://github.com/evilgeniusgaming/everyday-heroes/issues/196
