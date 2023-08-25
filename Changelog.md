@@ -194,6 +194,8 @@
 - [#136]: Vehicle Damage table icon is more legible
 - [#146]: Plan & Trick limit effects changed to "add" to avoid conflict with multi-class feats
 - [#151]: NPC token names should now match their actor names
+- [#168]: NPC explosives should now have proper limited uses
+- [#196]: NPC plan icons now match those in the compendium
 
 ## 1.5
 - [#1]: Add vehicles
