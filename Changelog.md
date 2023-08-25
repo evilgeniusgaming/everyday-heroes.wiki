@@ -7,6 +7,7 @@
 - [#190]: Rolling API has been updated to better support multiple rolls
 - [#191]: Token image should now match portrait image on creation of new actor
 - [#193]: Initiative should now take minimum ability check proficiency into account
+- [#194]: Missing NPCs and equipment from Quickstart Guide added
 
 ## [0.4.4]
 - [#183]: Max HP should now increase when hit dice denomination is changed through an active effect
