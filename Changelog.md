@@ -9,6 +9,9 @@
 - [#193]: Initiative should now take minimum ability check proficiency into account
 - [#194]: Missing NPCs and equipment from Quickstart Guide added
 
+## [0.4.5]
+- [#195] Plans should no longer show up on details tab of NPC sheets
+
 ## [0.4.4]
 - [#183]: Max HP should now increase when hit dice denomination is changed through an active effect
 - [#184]: Tag inputs will now properly save on items
@@ -285,6 +288,7 @@
 [0.4.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.1...release-0.4.2
 [0.4.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.2...release-0.4.3
 [0.4.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.3...release-0.4.4
+[0.4.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.4...release-0.4.5
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -449,4 +453,5 @@
 [#191]: https://github.com/evilgeniusgaming/everyday-heroes/issues/191
 [#193]: https://github.com/evilgeniusgaming/everyday-heroes/issues/193
 [#194]: https://github.com/evilgeniusgaming/everyday-heroes/issues/194
+[#195]: https://github.com/evilgeniusgaming/everyday-heroes/issues/195
 [#196]: https://github.com/evilgeniusgaming/everyday-heroes/issues/196
