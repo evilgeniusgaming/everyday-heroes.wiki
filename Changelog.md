@@ -269,6 +269,11 @@
 - Initial release of Escape from New York
 
 
+# Kong: Skull Island
+## 1.0
+- Initial release of Kong: Skull Island
+
+
 [0.1.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.0...release-0.1.1
 [0.1.2]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.1...release-0.1.2
 [0.1.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.2...release-0.1.3
