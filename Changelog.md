@@ -9,6 +9,12 @@
 - [#193]: Initiative should now take minimum ability check proficiency into account
 - [#194]: Missing NPCs and equipment from Quickstart Guide added
 
+## [0.4.6]
+- [#192]: Hot reload is now supported during development
+- [#199]: Skills should not long disappear when moused over in Chrome
+- [#200]: Rolls can now be overridden by custom module types
+- [#201]: Build process now uses PostCSS to support CSS nesting during development
+
 ## [0.4.5]
 - [#195] Plans should no longer show up on details tab of NPC sheets
 
@@ -294,6 +300,7 @@
 [0.4.3]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.2...release-0.4.3
 [0.4.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.3...release-0.4.4
 [0.4.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.4...release-0.4.5
+[0.4.6]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.5...release-0.4.6
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -456,7 +463,11 @@
 [#189]: https://github.com/evilgeniusgaming/everyday-heroes/issues/189
 [#190]: https://github.com/evilgeniusgaming/everyday-heroes/issues/190
 [#191]: https://github.com/evilgeniusgaming/everyday-heroes/issues/191
+[#192]: https://github.com/evilgeniusgaming/everyday-heroes/issues/192
 [#193]: https://github.com/evilgeniusgaming/everyday-heroes/issues/193
 [#194]: https://github.com/evilgeniusgaming/everyday-heroes/issues/194
 [#195]: https://github.com/evilgeniusgaming/everyday-heroes/issues/195
 [#196]: https://github.com/evilgeniusgaming/everyday-heroes/issues/196
+[#199]: https://github.com/evilgeniusgaming/everyday-heroes/issues/199
+[#200]: https://github.com/evilgeniusgaming/everyday-heroes/issues/200
+[#201]: https://github.com/evilgeniusgaming/everyday-heroes/issues/201
