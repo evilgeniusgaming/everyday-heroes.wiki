@@ -9,6 +9,12 @@
 - [#193]: Initiative should now take minimum ability check proficiency into account
 - [#194]: Missing NPCs and equipment from Quickstart Guide added
 
+## [0.4.7]
+- [#202]: Alternate damage types should no longer disappear
+- [#203]: Compendium content should be back
+- Actor sheets now get base actor type as class on module types
+- Flag added for compendiums to customize name displayed in Table of Contents
+
 ## [0.4.6]
 - [#192]: Hot reload is now supported during development
 - [#199]: Skills should not long disappear when moused over in Chrome
@@ -301,6 +307,7 @@
 [0.4.4]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.3...release-0.4.4
 [0.4.5]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.4...release-0.4.5
 [0.4.6]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.5...release-0.4.6
+[0.4.7]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.6...release-0.4.7
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -471,3 +478,5 @@
 [#199]: https://github.com/evilgeniusgaming/everyday-heroes/issues/199
 [#200]: https://github.com/evilgeniusgaming/everyday-heroes/issues/200
 [#201]: https://github.com/evilgeniusgaming/everyday-heroes/issues/201
+[#202]: https://github.com/evilgeniusgaming/everyday-heroes/issues/202
+[#203]: https://github.com/evilgeniusgaming/everyday-heroes/issues/203
