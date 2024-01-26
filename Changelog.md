@@ -299,6 +299,7 @@
 ## 1.2 (in progress)
 - [#76]: Vee now has two turns during a round
 - [#210]: Crow content now uses new damage enricher
+- [#213]: Compendiums are now grouped into folders & so are their contents
 
 ## 1.1
 - Initial release of The Crow
