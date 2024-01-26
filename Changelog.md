@@ -240,6 +240,10 @@
 # Core Rulebook
 ## 1.7 (in progress)
 - [#76]: Certain NPCs (such as God From Beyond) will now support multiple places in initiative
+- [#210]: Core Rulebook content now uses new damage enricher
+- [#212]: Rules now use embeds to include content
+- [#213]: Compendiums are now grouped into folders & so are their contents
+- [#215]: Sleuth and Mastermind multiclassing feats should now adjust resources properly
 
 ## 1.6
 - [#136]: Vehicle Damage table icon is more legible
@@ -294,6 +298,7 @@
 # The Crow
 ## 1.2 (in progress)
 - [#76]: Vee now has two turns during a round
+- [#210]: Crow content now uses new damage enricher
 
 ## 1.1
 - Initial release of The Crow
@@ -305,8 +310,21 @@
 
 
 # Kong: Skull Island
+## 1.1 (in progress)
+- [#210]: Kong content now uses new damage enricher
+
 ## 1.0
 - Initial release of Kong: Skull Island
+
+
+# Pacific Rim
+## 1.0
+- Initial release of Pacific Rim
+
+
+# Total Recall
+## 1.0
+- Initial release of Total Recall
 
 
 [0.1.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.1.0...release-0.1.1
