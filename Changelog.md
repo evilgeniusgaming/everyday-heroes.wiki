@@ -2,12 +2,24 @@
 ## 0.5.0 (in progress)
 - [#76]: Actors can now have multiple places in initiative
 - [#90], [#177]: Active effects interface will now display information on targeted field, validate user input, and support custom inputs where required
+- [#92]: New `[[/damage]]` enrich has been added
+- [#149]: Dropped support for v10
 - [#150]: Active effects targeting formulas now have custom handling for more intuitive behavior
+- [#186]: Weapon modes should now display icon when no type is selected
 - [#189]: Initiative configuration interface allows for easy customization of bonus and turn counts
 - [#190]: Rolling API has been updated to better support multiple rolls
 - [#191]: Token image should now match portrait image on creation of new actor
 - [#193]: Initiative should now take minimum ability check proficiency into account
 - [#194]: Missing NPCs and equipment from Quickstart Guide added
+- [#210]: Quickstart Guide content now uses new damage enricher
+- [#211], [#212]: Backported `@Embed` enricher from Foundry v12
+- [#213]: Compendiums are now grouped into folders & so are their contents
+- [#214]: `@FallbackUUID` enricher should now work with embedded documents
+- [#215]: Sleuth and Mastermind multiclassing feats should now adjust resources properly
+- [#216]: Created new save & skill enricher format
+- [#219]: Resource die counts can now be defined using formulas
+- [#220]: Abilities will now display source value in editing mode
+- [#221]: Module subtypes should now be able to define categories
 
 ## [0.4.7]
 - [#202]: Alternate damage types should no longer disappear
