@@ -1,5 +1,5 @@
 # Everyday Heroes System
-## 0.5.0 (in progress)
+## [0.5.0]
 - [#76]: Actors can now have multiple places in initiative
 - [#90], [#177]: Active effects interface will now display information on targeted field, validate user input, and support custom inputs where required
 - [#92]: New `[[/damage]]` enrich has been added
@@ -11,6 +11,7 @@
 - [#191]: Token image should now match portrait image on creation of new actor
 - [#193]: Initiative should now take minimum ability check proficiency into account
 - [#194]: Missing NPCs and equipment from Quickstart Guide added
+- [#208]: Resources can now count up from zero, rather than down from max
 - [#210]: Quickstart Guide content now uses new damage enricher
 - [#211], [#212]: Backported `@Embed` enricher from Foundry v12
 - [#213]: Compendiums are now grouped into folders & so are their contents
@@ -20,6 +21,12 @@
 - [#219]: Resource die counts can now be defined using formulas
 - [#220]: Abilities will now display source value in editing mode
 - [#221]: Module subtypes should now be able to define categories
+- [#224]: Weapons can now require multiple actions to reload
+- [#225]: Critical hit thresholds on weapons & ammunition can now use formulas
+- [#226]: Defense ability should now be overridable using `system.overrides.ability.defense`
+- [#227]: Feat categories can now specify whether they are major, minor, or either
+- [#229]: Compendium ordering should now properly be stripped for items added through advancement
+- [#230]: Attack bonus should no longer be added to weapons twice
 
 ## [0.4.9]
 - [#222]: Fixed issue with bringing up initiative dialog
@@ -528,6 +535,7 @@
 [#201]: https://github.com/evilgeniusgaming/everyday-heroes/issues/201
 [#202]: https://github.com/evilgeniusgaming/everyday-heroes/issues/202
 [#203]: https://github.com/evilgeniusgaming/everyday-heroes/issues/203
+[#208]: https://github.com/evilgeniusgaming/everyday-heroes/issues/208
 [#209]: https://github.com/evilgeniusgaming/everyday-heroes/issues/209
 [#210]: https://github.com/evilgeniusgaming/everyday-heroes/issues/210
 [#211]: https://github.com/evilgeniusgaming/everyday-heroes/issues/211
@@ -540,3 +548,9 @@
 [#220]: https://github.com/evilgeniusgaming/everyday-heroes/issues/220
 [#221]: https://github.com/evilgeniusgaming/everyday-heroes/issues/221
 [#222]: https://github.com/evilgeniusgaming/everyday-heroes/issues/222
+[#224]: https://github.com/evilgeniusgaming/everyday-heroes/issues/224
+[#225]: https://github.com/evilgeniusgaming/everyday-heroes/issues/225
+[#226]: https://github.com/evilgeniusgaming/everyday-heroes/issues/226
+[#227]: https://github.com/evilgeniusgaming/everyday-heroes/issues/227
+[#229]: https://github.com/evilgeniusgaming/everyday-heroes/issues/229
+[#230]: https://github.com/evilgeniusgaming/everyday-heroes/issues/230
