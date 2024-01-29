@@ -2,7 +2,7 @@
 ## [0.5.0]
 - [#76]: Actors can now have multiple places in initiative
 - [#90], [#177]: Active effects interface will now display information on targeted field, validate user input, and support custom inputs where required
-- [#92]: New `[[/damage]]` enrich has been added
+- [#92]: New `[[/damage]]` enricher has been added
 - [#149]: Dropped support for v10
 - [#150]: Active effects targeting formulas now have custom handling for more intuitive behavior
 - [#186]: Weapon modes should now display icon when no type is selected
