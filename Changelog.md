@@ -1,4 +1,8 @@
 # Everyday Heroes System
+## [0.5.1]
+- [#231]: NPC sheets with reload weapons should now render properly
+- System updates should work properly again
+
 ## [0.5.0]
 - [#76]: Actors can now have multiple places in initiative
 - [#90], [#177]: Active effects interface will now display information on targeted field, validate user input, and support custom inputs where required
@@ -360,6 +364,7 @@
 [0.4.8]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.7...release-0.4.8
 [0.4.9]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.8...release-0.4.9
 [0.5.0]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.4.9...release-0.5.0
+[0.5.1]: https://github.com/evilgeniusgaming/everyday-heroes/compare/release-0.5.0...release-0.5.1
 
 [#1]: https://github.com/evilgeniusgaming/everyday-heroes/issues/1
 [#7]: https://github.com/evilgeniusgaming/everyday-heroes/issues/7
@@ -554,3 +559,4 @@
 [#227]: https://github.com/evilgeniusgaming/everyday-heroes/issues/227
 [#229]: https://github.com/evilgeniusgaming/everyday-heroes/issues/229
 [#230]: https://github.com/evilgeniusgaming/everyday-heroes/issues/230
+[#231]: https://github.com/evilgeniusgaming/everyday-heroes/issues/231
